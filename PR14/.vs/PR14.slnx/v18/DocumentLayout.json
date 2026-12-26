@@ -1,0 +1,123 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\borsc\\source\\repos\\PR14\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A385550C-DC7D-26A5-4102-DC5E00ED4B8D}|PR14\\PR14.csproj|c:\\users\\borsc\\source\\repos\\pr14\\pr14\\zv2scvet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A385550C-DC7D-26A5-4102-DC5E00ED4B8D}|PR14\\PR14.csproj|solutionrelative:pr14\\zv2scvet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A385550C-DC7D-26A5-4102-DC5E00ED4B8D}|PR14\\PR14.csproj|c:\\users\\borsc\\source\\repos\\pr14\\pr14\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A385550C-DC7D-26A5-4102-DC5E00ED4B8D}|PR14\\PR14.csproj|solutionrelative:pr14\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A385550C-DC7D-26A5-4102-DC5E00ED4B8D}|PR14\\PR14.csproj|c:\\users\\borsc\\source\\repos\\pr14\\pr14\\zv2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A385550C-DC7D-26A5-4102-DC5E00ED4B8D}|PR14\\PR14.csproj|solutionrelative:pr14\\zv2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A385550C-DC7D-26A5-4102-DC5E00ED4B8D}|PR14\\PR14.csproj|c:\\users\\borsc\\source\\repos\\pr14\\pr14\\z2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A385550C-DC7D-26A5-4102-DC5E00ED4B8D}|PR14\\PR14.csproj|solutionrelative:pr14\\z2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A385550C-DC7D-26A5-4102-DC5E00ED4B8D}|PR14\\PR14.csproj|c:\\users\\borsc\\source\\repos\\pr14\\pr14\\zv1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A385550C-DC7D-26A5-4102-DC5E00ED4B8D}|PR14\\PR14.csproj|solutionrelative:pr14\\zv1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A385550C-DC7D-26A5-4102-DC5E00ED4B8D}|PR14\\PR14.csproj|c:\\users\\borsc\\source\\repos\\pr14\\pr14\\z1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A385550C-DC7D-26A5-4102-DC5E00ED4B8D}|PR14\\PR14.csproj|solutionrelative:pr14\\z1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Zv2sCvet.cs",
+              "DocumentMoniker": "C:\\Users\\borsc\\source\\repos\\PR14\\PR14\\Zv2sCvet.cs",
+              "RelativeDocumentMoniker": "PR14\\Zv2sCvet.cs",
+              "ToolTip": "C:\\Users\\borsc\\source\\repos\\PR14\\PR14\\Zv2sCvet.cs",
+              "RelativeToolTip": "PR14\\Zv2sCvet.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAwwAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T06:40:56.884Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Zv2.cs",
+              "DocumentMoniker": "C:\\Users\\borsc\\source\\repos\\PR14\\PR14\\Zv2.cs",
+              "RelativeDocumentMoniker": "PR14\\Zv2.cs",
+              "ToolTip": "C:\\Users\\borsc\\source\\repos\\PR14\\PR14\\Zv2.cs",
+              "RelativeToolTip": "PR14\\Zv2.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAUwCgAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T09:29:01.216Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Zv1.cs",
+              "DocumentMoniker": "C:\\Users\\borsc\\source\\repos\\PR14\\PR14\\Zv1.cs",
+              "RelativeDocumentMoniker": "PR14\\Zv1.cs",
+              "ToolTip": "C:\\Users\\borsc\\source\\repos\\PR14\\PR14\\Zv1.cs",
+              "RelativeToolTip": "PR14\\Zv1.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAwwBYAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T09:28:42.203Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Z2.cs",
+              "DocumentMoniker": "C:\\Users\\borsc\\source\\repos\\PR14\\PR14\\Z2.cs",
+              "RelativeDocumentMoniker": "PR14\\Z2.cs",
+              "ToolTip": "C:\\Users\\borsc\\source\\repos\\PR14\\PR14\\Z2.cs",
+              "RelativeToolTip": "PR14\\Z2.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAwwDQAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T09:01:51.562Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Z1.cs",
+              "DocumentMoniker": "C:\\Users\\borsc\\source\\repos\\PR14\\PR14\\Z1.cs",
+              "RelativeDocumentMoniker": "PR14\\Z1.cs",
+              "ToolTip": "C:\\Users\\borsc\\source\\repos\\PR14\\PR14\\Z1.cs",
+              "RelativeToolTip": "PR14\\Z1.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwAgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T07:30:39.057Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\borsc\\source\\repos\\PR14\\PR14\\Program.cs",
+              "RelativeDocumentMoniker": "PR14\\Program.cs",
+              "ToolTip": "C:\\Users\\borsc\\source\\repos\\PR14\\PR14\\Program.cs",
+              "RelativeToolTip": "PR14\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T06:23:12.22Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+C:\Users\borsc\source\repos\LibPR15\LibPR15\bin\Debug\net10.0\LibPR15.deps.json
+C:\Users\borsc\source\repos\LibPR15\LibPR15\bin\Debug\net10.0\LibPR15.dll
+C:\Users\borsc\source\repos\LibPR15\LibPR15\bin\Debug\net10.0\LibPR15.pdb
+C:\Users\borsc\source\repos\LibPR15\LibPR15\obj\Debug\net10.0\LibPR15.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\borsc\source\repos\LibPR15\LibPR15\obj\Debug\net10.0\LibPR15.AssemblyInfoInputs.cache
+C:\Users\borsc\source\repos\LibPR15\LibPR15\obj\Debug\net10.0\LibPR15.AssemblyInfo.cs
+C:\Users\borsc\source\repos\LibPR15\LibPR15\obj\Debug\net10.0\LibPR15.csproj.CoreCompileInputs.cache
+C:\Users\borsc\source\repos\LibPR15\LibPR15\obj\Debug\net10.0\LibPR15.dll
+C:\Users\borsc\source\repos\LibPR15\LibPR15\obj\Debug\net10.0\refint\LibPR15.dll
+C:\Users\borsc\source\repos\LibPR15\LibPR15\obj\Debug\net10.0\LibPR15.pdb
+C:\Users\borsc\source\repos\LibPR15\LibPR15\obj\Debug\net10.0\ref\LibPR15.dll
+C:\Users\borsc\source\repos\LibPR15\LibPR15\obj\Debug\net10.0\LibPR15.csproj.Up2Date

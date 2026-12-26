@@ -1,0 +1,14 @@
+C:\Users\borsc\source\repos\prog7\prog7\bin\Debug\net10.0\prog7.exe
+C:\Users\borsc\source\repos\prog7\prog7\bin\Debug\net10.0\prog7.deps.json
+C:\Users\borsc\source\repos\prog7\prog7\bin\Debug\net10.0\prog7.runtimeconfig.json
+C:\Users\borsc\source\repos\prog7\prog7\bin\Debug\net10.0\prog7.dll
+C:\Users\borsc\source\repos\prog7\prog7\bin\Debug\net10.0\prog7.pdb
+C:\Users\borsc\source\repos\prog7\prog7\obj\Debug\net10.0\prog7.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\borsc\source\repos\prog7\prog7\obj\Debug\net10.0\prog7.AssemblyInfoInputs.cache
+C:\Users\borsc\source\repos\prog7\prog7\obj\Debug\net10.0\prog7.AssemblyInfo.cs
+C:\Users\borsc\source\repos\prog7\prog7\obj\Debug\net10.0\prog7.csproj.CoreCompileInputs.cache
+C:\Users\borsc\source\repos\prog7\prog7\obj\Debug\net10.0\prog7.dll
+C:\Users\borsc\source\repos\prog7\prog7\obj\Debug\net10.0\refint\prog7.dll
+C:\Users\borsc\source\repos\prog7\prog7\obj\Debug\net10.0\prog7.pdb
+C:\Users\borsc\source\repos\prog7\prog7\obj\Debug\net10.0\prog7.genruntimeconfig.cache
+C:\Users\borsc\source\repos\prog7\prog7\obj\Debug\net10.0\ref\prog7.dll

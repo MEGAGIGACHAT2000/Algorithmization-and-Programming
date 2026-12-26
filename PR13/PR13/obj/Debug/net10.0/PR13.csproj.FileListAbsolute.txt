@@ -1,0 +1,15 @@
+C:\Users\borsc\source\repos\PR13\PR13\bin\Debug\net10.0\PR13.exe
+C:\Users\borsc\source\repos\PR13\PR13\bin\Debug\net10.0\PR13.deps.json
+C:\Users\borsc\source\repos\PR13\PR13\bin\Debug\net10.0\PR13.runtimeconfig.json
+C:\Users\borsc\source\repos\PR13\PR13\bin\Debug\net10.0\PR13.dll
+C:\Users\borsc\source\repos\PR13\PR13\bin\Debug\net10.0\PR13.pdb
+C:\Users\borsc\source\repos\PR13\PR13\obj\Debug\net10.0\PR13.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\borsc\source\repos\PR13\PR13\obj\Debug\net10.0\PR13.AssemblyInfoInputs.cache
+C:\Users\borsc\source\repos\PR13\PR13\obj\Debug\net10.0\PR13.AssemblyInfo.cs
+C:\Users\borsc\source\repos\PR13\PR13\obj\Debug\net10.0\PR13.csproj.CoreCompileInputs.cache
+C:\Users\borsc\source\repos\PR13\PR13\obj\Debug\net10.0\PR13.dll
+C:\Users\borsc\source\repos\PR13\PR13\obj\Debug\net10.0\refint\PR13.dll
+C:\Users\borsc\source\repos\PR13\PR13\obj\Debug\net10.0\PR13.pdb
+C:\Users\borsc\source\repos\PR13\PR13\obj\Debug\net10.0\PR13.genruntimeconfig.cache
+C:\Users\borsc\source\repos\PR13\PR13\obj\Debug\net10.0\ref\PR13.dll
+C:\Users\borsc\source\repos\PR13\PR13\obj\Debug\net10.0\PR13.csproj.Up2Date

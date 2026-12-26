@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\borsc\\source\\repos\\PR8\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9C45CBFF-FC23-2169-9227-E4DBCE3B2043}|PR8\\PR8.csproj|c:\\users\\borsc\\source\\repos\\pr8\\pr8\\z2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C45CBFF-FC23-2169-9227-E4DBCE3B2043}|PR8\\PR8.csproj|solutionrelative:pr8\\z2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Z2.cs",
+              "DocumentMoniker": "C:\\Users\\borsc\\source\\repos\\PR8\\PR8\\Z2.cs",
+              "RelativeDocumentMoniker": "PR8\\Z2.cs",
+              "ToolTip": "C:\\Users\\borsc\\source\\repos\\PR8\\PR8\\Z2.cs",
+              "RelativeToolTip": "PR8\\Z2.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAywAgAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-30T14:13:08.982Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

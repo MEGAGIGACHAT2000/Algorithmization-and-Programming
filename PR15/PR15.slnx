@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../LibPR15/LibPR15/LibPR15.csproj" />
+  <Project Path="PR15/PR15.csproj" />
+</Solution>
